@@ -22,4 +22,6 @@ jobs:
       - name: Packages
         run: ./package.sh "$GITHUB_REF_NAME" dist
       - name: Release
-        run: gh release create "$GITHUB_REF_NAME" dist/* --title "$GITHUB_REF_NAME" --notes "Wallpaper sets for Jantar. Install from Jantar's package repositories: apt install jantar-wallpapers-amber (or -resin)."
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/* --title "$GITHUB_REF_NAME" \
+            --notes "Wallpaper sets for Jantar. Install from Jantar's package repositories with apt install jantar-wallpapers-amber (or -resin)."
