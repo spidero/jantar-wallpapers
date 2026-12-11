@@ -6,10 +6,14 @@ Wallpaper sets for the [Jantar](https://github.com/spidero/jantar) desktop, 3840
 |---|---|---|
 | Amber (Bursztyn) | `jantar-wallpapers-amber` | macro photographs of Baltic amber (the default set) |
 | Resin (Żywica) | `jantar-wallpapers-resin` | glossy abstract amber resin, dark and light |
+| Mountains (Góry) | `jantar-wallpapers-mountains` | misty mountain meadows and ridges, warm and cool light |
+| Baltic (Bałtyk) | `jantar-wallpapers-baltic` | Baltic shore: dunes, calm sea, breakwaters, cliffs |
+| Minimal (Minimal) | `jantar-wallpapers-minimal` | geometric amber shapes on dark and light backgrounds |
+| all of them | `jantar-wallpapers-all` | a metapackage that installs every set |
 
 Install from Jantar's package repositories (see [installation](https://spidero.github.io/jantar/install.html)):
 
-    sudo apt install jantar-wallpapers-amber jantar-wallpapers-resin
+    sudo apt install jantar-wallpapers-all      # or single sets, e.g. jantar-wallpapers-baltic
 
 Then choose the set in Jantar's settings: Wallpaper, Wallpaper set.
 
