@@ -11,6 +11,7 @@ Wallpaper sets for the [Jantar](https://github.com/spidero/jantar) desktop, 3840
 | Minimal (Minimal) | `jantar-wallpapers-minimal` | geometric amber shapes on dark and light backgrounds |
 | Atlas (Atlas) | `jantar-wallpapers-atlas` | maps of Europe drawn from data: rivers, cities at night, the Hanseatic League, the depths of the seas |
 | Old maps (Dawne mapy) | `jantar-wallpapers-antiqua` | Europe in the style of old maps: hand-coloured, with ships, sea monsters and Latin names |
+| Sky over Europe (Niebo nad Europą) | `jantar-wallpapers-caelum` | star charts of the sky over Europe: winter and summer nights, a planisphere and Hevelius's constellations |
 | all of them | `jantar-wallpapers-all` | a metapackage that installs every set |
 
 Install from Jantar's package repositories (see [installation](https://spidero.github.io/jantar/install.html)):
@@ -29,3 +30,5 @@ The amber map (`amber/amber-7.webp`) uses [Natural Earth](https://www.naturalear
 its source is in [`sources/amber-map/`](sources/amber-map/).
 The Atlas set uses Natural Earth data too; its source is in [`sources/atlas/`](sources/atlas/).
 The Old maps set (`antiqua/`) uses Natural Earth data too; its source is in [`sources/antiqua/`](sources/antiqua/).
+The Sky over Europe set (`caelum/`) is drawn from [d3-celestial](https://github.com/ofrohn/d3-celestial) data
+(BSD 3-Clause, Olaf Frohn); its source is in [`sources/caelum/`](sources/caelum/).

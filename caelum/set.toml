@@ -1,0 +1,11 @@
+name = "Sky over Europe"
+author = "Jantar"
+license = "CC-BY-SA-4.0"
+[names]
+pl = "Niebo nad Europą"
+de = "Himmel über Europa"
+es = "Cielo sobre Europa"
+lt = "Dangus virš Europos"
+lv = "Debesis pār Eiropu"
+et = "Taevas Euroopa kohal"
+nb = "Himmelen over Europa"
