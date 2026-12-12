@@ -25,6 +25,12 @@ Then choose the set in Jantar's settings: Wallpaper, Wallpaper set.
 A set is a directory with the images and `set.toml` (name, author, license, translated names);
 Jantar also reads sets from `~/.local/share/jantar/wallpapers/<id>/`.
 
+## Support
+
+If Jantar is useful to you, you can support its development through
+[GitHub Sponsors](https://github.com/sponsors/spidero) or [PayPal](https://paypal.me/spidero). Support is a voluntary
+donation and does not buy features or priority.
+
 ## License
 
 The images are licensed under [CC BY-SA 4.0](LICENSE), author: Jantar project.
