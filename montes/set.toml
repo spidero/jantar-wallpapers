@@ -1,0 +1,11 @@
+name = "Mountains of Europe"
+author = "Jantar"
+license = "CC-BY-SA-4.0"
+[names]
+pl = "Góry Europy"
+de = "Berge Europas"
+es = "Montañas de Europa"
+lt = "Europos kalnai"
+lv = "Eiropas kalni"
+et = "Euroopa mäed"
+nb = "Fjell i Europa"
