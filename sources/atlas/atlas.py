@@ -12,7 +12,7 @@ SCALE = 3600.0
 CX, CY = 2060.0, 900.0
 KM = SCALE / 6371.0
 BOX = (-32.0, 25.0, 60.0, 74.0)
-WIDE = (-75.0, 10.0, 80.0, 86.0)  # for layers that must reach the frame corners  # lon/lat window everything is clipped to before projecting
+WIDE = (-75.0, 10.0, 80.0, 86.0)  # for layers that must reach the frame corners
 
 
 def set_view(lat0, lon0, scale, cx, cy):
@@ -469,4 +469,5 @@ def main():
         open(os.path.join(out, f"atlas-{i}.svg"), "w").write(f(ne))
 
 
-main()
+if __name__ == "__main__":
+    main()
