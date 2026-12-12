@@ -1,17 +1,17 @@
 # Amber map of Europe (amber/amber-7.webp)
 
 The map is drawn from data, not generated: country shapes from
-[Natural Earth](https://www.naturalearthdata.com/) 1:50m admin-0 countries (public domain),
+[Natural Earth](https://www.naturalearthdata.com/) 1:10m admin-0 countries, Poland's point of view (Crimea is Ukraine) (public domain),
 Lambert azimuthal equal-area projection centred on 52° N 15° E. Europe only; of Russia only the
 Kaliningrad oblast (Sambia, the largest amber deposit).
 
 `europe.py` writes five styles as SVG; the wallpaper is the first one, `1-noc` (night).
 `svgr` renders an SVG to PNG with resvg and the system fonts (Noto Sans, Noto Serif).
 
-    curl -LO https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson
+    curl -LO https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries_pol.geojson
     cargo build --release --manifest-path svgr/Cargo.toml
     mkdir -p out
-    SVGR=svgr/target/release/svgr python3 -I europe.py ne_50m_admin_0_countries.geojson out
+    SVGR=svgr/target/release/svgr python3 -I europe.py ne_10m_admin_0_countries_pol.geojson out
     svgr/target/release/svgr out/1-noc.svg out/1-noc.png
     python3 -c "from PIL import Image; Image.open('out/1-noc.png').convert('RGB').save('amber-7.webp', quality=90, method=6)"
 

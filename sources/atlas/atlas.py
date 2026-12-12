@@ -87,6 +87,16 @@ def area_d(polys, box=BOX):
     return d
 
 
+# Borders as Poland sees them (Natural Earth's point-of-view file): Crimea is Ukraine. The default
+# file draws de facto control and puts Crimea in Russia, which these maps leave out.
+COUNTRIES = "ne_10m_admin_0_countries_pol"
+
+
+def in_crimea(lon, lat):
+    """Crimea (to the Kerch Strait), for data that still files it under Russia."""
+    return 32.4 < lon < 36.65 and 44.3 < lat < 46.3
+
+
 def read(ne, name):
     return json.load(open(os.path.join(ne, name + ".geojson")))["features"]
 
@@ -95,7 +105,7 @@ def europe(ne, russia_west=None):
     """Path of Europe's countries (Russia: only Kaliningrad, or everything west of russia_west° E),
     without the Atlantic islands; also the set of country codes."""
     eu, borders, codes = [], "", set()
-    for f in read(ne, "ne_10m_admin_0_countries"):
+    for f in read(ne, COUNTRIES):
         p = f["properties"]
         if p["CONTINENT"] != "Europe":
             continue
@@ -260,10 +270,11 @@ def night(ne):
     places = []
     for f in read(ne, "ne_10m_populated_places_simple"):
         p = f["properties"]
-        if p["adm0_a3"] not in codes:
-            continue
         lo, la = p["longitude"], p["latitude"]
-        if p["adm0_a3"] == "RUS" and not (19 < lo < 23 and 54 < la < 56):
+        country = "UKR" if in_crimea(lo, la) else p["adm0_a3"]
+        if country not in codes:
+            continue
+        if country == "RUS" and not (19 < lo < 23 and 54 < la < 56):
             continue
         if lo < -20 or la < 34:
             continue
@@ -415,7 +426,7 @@ def seas(ne):
         layers += f'<path d="{d}" fill="{color}" fill-rule="evenodd"/>'
     # Land outside Europe, dim, so Africa and Asia do not read as sea.
     other = ""
-    for f in read(ne, "ne_10m_admin_0_countries"):
+    for f in read(ne, COUNTRIES):
         if f["properties"].get("CONTINENT") != "Europe" or f["properties"].get("ADM0_A3") == "RUS":
             other += area_d(polygons(f["geometry"]), WIDE)
     lab = "#9fd0de"

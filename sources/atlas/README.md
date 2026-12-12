@@ -1,7 +1,8 @@
 # Atlas: maps of Europe (atlas/)
 
 The maps are drawn from data, not generated: [Natural Earth](https://www.naturalearthdata.com/) 1:10m
-(public domain), Lambert azimuthal equal-area projection. Names are Latin, so the pictures do not depend
+(public domain), Lambert azimuthal equal-area projection. Borders come from Natural Earth's file for
+Poland's point of view, so Crimea is part of Ukraine. Names are Latin, so the pictures do not depend
 on a language.
 
 - `atlas-1` *Flumina*: rivers and lakes, with the lengths of eight great rivers;
@@ -15,7 +16,7 @@ on a language.
 
     mkdir ne && cd ne
     base=https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson
-    for f in admin_0_countries rivers_lake_centerlines_scale_rank rivers_europe lakes lakes_europe \
+    for f in admin_0_countries_pol rivers_lake_centerlines_scale_rank rivers_europe lakes lakes_europe \
              populated_places_simple bathymetry_L_0 bathymetry_K_200 bathymetry_J_1000 bathymetry_I_2000 \
              bathymetry_H_3000 bathymetry_G_4000 bathymetry_F_5000; do curl -LO $base/ne_10m_$f.geojson; done
     cd ..
