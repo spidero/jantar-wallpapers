@@ -9,6 +9,7 @@ Wallpaper sets for the [Jantar](https://github.com/spidero/jantar) desktop, 3840
 | Mountains (Góry) | `jantar-wallpapers-mountains` | misty mountain meadows and ridges, warm and cool light |
 | Baltic (Bałtyk) | `jantar-wallpapers-baltic` | Baltic shore: dunes, calm sea, breakwaters, cliffs |
 | Minimal (Minimal) | `jantar-wallpapers-minimal` | geometric amber shapes on dark and light backgrounds |
+| Atlas (Atlas) | `jantar-wallpapers-atlas` | maps of Europe drawn from data: rivers, cities at night, the Hanseatic League, the depths of the seas |
 | all of them | `jantar-wallpapers-all` | a metapackage that installs every set |
 
 Install from Jantar's package repositories (see [installation](https://spidero.github.io/jantar/install.html)):
@@ -25,3 +26,4 @@ Jantar also reads sets from `~/.local/share/jantar/wallpapers/<id>/`.
 The images are licensed under [CC BY-SA 4.0](LICENSE), author: Jantar project.
 The amber map (`amber/amber-7.webp`) uses [Natural Earth](https://www.naturalearthdata.com/) data (public domain);
 its source is in [`sources/amber-map/`](sources/amber-map/).
+The Atlas set uses Natural Earth data too; its source is in [`sources/atlas/`](sources/atlas/).
