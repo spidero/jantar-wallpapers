@@ -4,7 +4,7 @@ Wallpaper sets for the [Jantar](https://github.com/spidero/jantar) desktop, 3840
 
 | Set | Package | What |
 |---|---|---|
-| Amber (Bursztyn) | `jantar-wallpapers-amber` | macro photographs of Baltic amber (the default set) |
+| Amber (Bursztyn) | `jantar-wallpapers-amber` | macro photographs of Baltic amber and an infographic map of amber in Europe (the default set) |
 | Resin (Żywica) | `jantar-wallpapers-resin` | glossy abstract amber resin, dark and light |
 | Mountains (Góry) | `jantar-wallpapers-mountains` | misty mountain meadows and ridges, warm and cool light |
 | Baltic (Bałtyk) | `jantar-wallpapers-baltic` | Baltic shore: dunes, calm sea, breakwaters, cliffs |
@@ -23,3 +23,5 @@ Jantar also reads sets from `~/.local/share/jantar/wallpapers/<id>/`.
 ## License
 
 The images are licensed under [CC BY-SA 4.0](LICENSE), author: Jantar project.
+The amber map (`amber/amber-7.webp`) uses [Natural Earth](https://www.naturalearthdata.com/) data (public domain);
+its source is in [`sources/amber-map/`](sources/amber-map/).

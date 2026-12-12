@@ -1,0 +1,8 @@
+[package]
+name = "svgr"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+resvg = "0.51"
+[profile.release]
+opt-level = 3
