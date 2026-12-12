@@ -1,0 +1,11 @@
+name = "Baltic capitals"
+author = "Jantar"
+license = "CC-BY-SA-4.0"
+[names]
+pl = "Stolice nad Bałtykiem"
+de = "Hauptstädte des Ostseeraums"
+es = "Capitales del Báltico"
+lt = "Baltijos regiono sostinės"
+lv = "Baltijas reģiona galvaspilsētas"
+et = "Läänemere pealinnad"
+nb = "Hovedsteder ved Østersjøen"
